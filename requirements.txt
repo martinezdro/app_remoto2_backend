@@ -1,0 +1,9 @@
+Django
+djangorestframework
+mysqlclient
+django-cors-headers
+python-dotenv
+gunicorn
+bcrypt
+argon2-cffi
+djangorestframework-simplejwt
