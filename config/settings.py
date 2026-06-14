@@ -29,8 +29,9 @@ DEBUG = True
 
 # los datos de GLOBAL es para guardar la ruta completa de las imagenes
 GLOBAL_IP = '192.168.100.17'
+#GLOBAL_IP = '127.0.0.1'
 GLOBAL_HOST = '8000'
-ALLOWED_HOSTS = [GLOBAL_IP]
+ALLOWED_HOSTS = [GLOBAL_IP, "keenly-circling-pureblood.ngrok-free.dev"]
 
 
 
@@ -54,6 +55,8 @@ INSTALLED_APPS = [
     'corsheaders',
     'users',
     'authentication',
+    'payments', # nuevo para mp  
+
 ]
 
 MIDDLEWARE = [
@@ -209,3 +212,10 @@ SIMPLE_JWT = {
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+
+
+
+### para mercado pago (el token deben copiarlo desde MP developers ACCESS TOKEN ####
+MERCADOPAGO_ACCESS_TOKEN = (
+    "APP_USR-2454396002021132-061309-2b00fa320c2689d79950f2f049e6e130-3470891324"
+)

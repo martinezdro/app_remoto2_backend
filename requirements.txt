@@ -7,3 +7,4 @@ gunicorn
 bcrypt
 argon2-cffi
 djangorestframework-simplejwt
+mercadopago==3.2.0

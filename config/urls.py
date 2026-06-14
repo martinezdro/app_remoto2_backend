@@ -32,6 +32,7 @@ urlpatterns = [
     #path('users/', include('users.urls')),
     path('api/', include('users.urls')),
     path('auth/', include('authentication.urls')),
+    path('payments/', include('payments.urls')),
 ]
 
 
